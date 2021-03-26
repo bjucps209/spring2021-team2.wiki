@@ -77,3 +77,8 @@ Bonus
 
 * Character Selection 
  * At the beginning of the game the user will be allowed to choose which type of fish he would like to be the one he plays with. 
+
+
+
+# Changes needed
+* First change
