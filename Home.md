@@ -16,11 +16,10 @@ Points are awarded based on the number of fish you eat. In the higher levels, th
 
 ## Levels: 
 
-There will be a total of 4 levels. The fourth level is a bonus level which can only be achieved through a certain number of earned points. Level 1 will have no bombs, and no time limit. Level 2 will have only bombs in the ocean. Level 3 will have bombs and torpedo fish.
+There will be a total of 4 levels. The fourth level is a bonus level which can only be achieved through a certain number of earned points. Level 1 will have no mines, and no time limit. Level 2 will have only mines in the ocean. Level 3 will have mines and torpedo sharks.
 
 ## Difficulty Levels
-
-Difficulty levels will be Easy, Medium, and Hard. The harder the difficulty, the time limit is shortened, the opponents speed is greater, and more bombs are implemented.  
+Difficulty levels will be Easy, Medium, and Hard. The harder the difficulty, the time limit is shortened, the opponents speed is greater, and more mines are added.
 
 ## Level Designer
 The user will be able to design a custom level where they are able to change
@@ -76,12 +75,13 @@ This program will run on a Windows 10 platform and will have a GUI interface. It
   * If you click right button on the mouse then the user fish would receive a boost. 
   * If you click left button on the mouse, the smaller fish would be attracted you your fish, making it easier to swallow. 
 * Easter Eggs
-  * Bombs
-    * Bombs will be in the water falling with the food. If you make contact with a bomb you will lose a life.  
+  * Mines
+    * Mines will be in the water falling with the food. If you make contact with a bomb you will lose a life.  
   * Poison Fish
     * Poison fish be disguised as normal fish but will take a life away if the user makes contact with it. 
   * Torpedo Sharks
-    * When a torpedo shark appears, there will be a warning because he will eat everything in his sight. He is bigger and faster than everyone else and shows no mercy. 
+    * When a torpedo shark appears, there will be a warning because he will eat everything in sight. He is bigger and faster than everyone else and shows 
+      no mercy. 
 
 Bonus 
 
