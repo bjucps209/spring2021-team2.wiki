@@ -54,13 +54,10 @@ This program will run on a Windows 10 platform and will have a GUI interface. It
 
 ### A-Level 
 
-* Skills 
-
-* Easter Eggs 
-
- 1. Bomb 
-
- 2. Torpedo Sharks  
+* Skills
+* Easter Eggs
+  * Bomb
+  * Torpedo Sharks
 
 Bonus 
 
