@@ -6,19 +6,19 @@ You begin as a small fish in the ocean. You work your way up the food chain by e
 
 # Game Details 
 
-##Game Play: 
+## Game Play: 
 
 The game will start in one of two ways. The user may choose to start a new game or to load an old game. If the user starts a new game, the user will be required to enter a name, and then choose the difficulty. If the user chooses to load an old game, he will be able to play the game he had saved previously. When the user quits, the game window will display an alert asking the user whether they want to save the game or lose their progress.  
 
-##Point System: 
+## Point System: 
 
 Points are awarded based on the number of fish you eat. In the higher levels, the bigger fish are worth more points. Each level introduces a new type of fish, each one stronger than the level before.  
 
-##Levels: 
+## Levels: 
 
 There will be a total of 4 levels. The fourth level is a bonus level which can only be achieved through a certain number of earned points.  
 
-##Technical Aspects: 
+## Technical Aspects: 
 
 This program will run on a Windows 10 platform and will have a GUI interface. It will have a Title Screen to allow the user to select difficulty, levels 1-3, and to load a new game. Also, the Title Screen will have buttons to an About screen and a Help screen. 
 
