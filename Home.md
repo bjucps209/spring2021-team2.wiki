@@ -23,8 +23,13 @@ There will be a total of 4 levels. The fourth level is a bonus level which can o
 Difficulty levels will be Easy, Medium, and Hard. The harder the difficulty, the time limit is shortened, the opponents speed is greater, and more bombs are implemented.  
 
 ## Level Designer
+The user will be able to design a custom level where they are able to change
+     * the fish they start out as 
+     * obstacles
+     * enemy fish
+     * background of the game
 
-The user will be able to drag and drop various obstacles into the sea before the level begins. The fish will not be able to cross the rock and will be forced to go in a different direction. 
+
 
 ## Technical Aspects: 
 
