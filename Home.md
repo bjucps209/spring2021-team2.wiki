@@ -49,8 +49,7 @@ This program will run on a Windows 10 platform and will have a GUI interface. It
  
 
 ## Sketch
-![](https://media.discordapp.net/attachments/621868172219514882/824799497569173504/2021-03-25_20_16_00-Photos.png?width=722&height=556)
-
+![](https://cdn.discordapp.com/attachments/814992950546530415/825189871831482448/unknown.png)
 
 ## Features 
 
