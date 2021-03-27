@@ -31,8 +31,9 @@ Difficulty levels will be Easy, Medium, and Hard. The harder the difficulty, the
 ## Level Designer
 The user will be able to design a custom level where they are able to change
 * Obstacles in the game
-* Enemy fish types and locations
+* Enemy fish types 
 * The background of the game
+* The time limit of the game
 
 
 ## Technical Aspects: 
