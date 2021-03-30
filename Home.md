@@ -75,7 +75,7 @@ This program will run on a Windows 10 platform and will have a GUI interface. It
   * If you click left button on the mouse, the smaller fish would be attracted you your fish, making it easier to swallow. 
 * Easter Eggs
   * Mines
-    * Mines will be in the water falling with the food. If you make contact with a bomb you will lose a life.  
+    * Mines will be in the water falling with the food. If you make contact with a mine you will lose a life.  
   * Poison Fish
     * Poison fish be disguised as normal fish but will immediately take a life away if the user makes contact with it, no matter what the players health meter is at. 
   * Torpedo Sharks
