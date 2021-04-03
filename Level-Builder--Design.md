@@ -21,6 +21,18 @@ In addition, the user will be able to open a level  of the game and modify it us
   
 
 # File Format
+A level save file shall be a .txt file with the following format.
+
+   
+***
+Format 
+Level Name, Level Difficulty, Level Image,  Level Enemy Fish, Boss Fish Present or No, Obstacles X and Y's, Orb X and Y's
+
+Example
+
+"The Aquarium", 1, Aquarium.png, 9, 1,(2,2),(4,8),(8,3),(56,90)
 
 
 
+
+***
