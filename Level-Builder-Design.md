@@ -25,7 +25,8 @@ A level save file will be a .txt file with the following format.
 1. Level Details   **L**   
 2. Obstacles       **OB**
 3. Orbs            **OR** 
-Line Delimiter = "/r" (CR)
+
+Line Delimiter = "/r" (CR)(13)
 
 Attribute Delimiter= ","
    
