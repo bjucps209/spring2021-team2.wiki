@@ -22,6 +22,7 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * enableCheatMode(): turns cheat mode on
 * disableCheatMode(): turns cheat mode off
 * addshark(): Add a shark to the FishGame list
+* sharkpass(): delete everything on the way the shark passed
 # AllObject
 The class have variable and method that will be used by most object
 ### Variables
