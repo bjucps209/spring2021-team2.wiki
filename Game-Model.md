@@ -1,5 +1,8 @@
 ![](https://github.com/bjucps209/spring2021-team2/blob/main/Project.JPG)
 # FishGame
+
+***
+The central class of the Game Model. It holds and updates all the GameObjects.
 ### Variables
 * objectStorage: An ArrayList use to handle all all GameObjects
 * life: the number of life of the user remains
