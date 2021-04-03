@@ -1,5 +1,7 @@
 [HighScore.java](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/HighScores/HighScore.java)
+
 [HighScoreManager.java](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/HighScores/HighScoreManager.java)
+
 [HighScoreTest.java](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/HighScores/HighScoreTest.java)
 
 * The file will be in txt format
