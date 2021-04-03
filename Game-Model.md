@@ -14,3 +14,10 @@
 * isCheatModeOn: if cheat mode is on, user fish will not die
 * isGameOver: use to handle even while user win or lose
 ### Method
+* Fishmeet(): handle while two fish touch each other
+* blockingArea(): block the area that do not allow user to swim cross
+* add(AllObject a): adds a new GameObject to the FishGame list
+* remove(AllObject a): removes a GameObject from the FishGame list
+* enableCheatMode(): turns cheat mode on
+* disableCheatMode(): turns cheat mode off
+* addshark(): Add a shark to the FishGame list
