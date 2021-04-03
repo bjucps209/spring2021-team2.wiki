@@ -11,3 +11,6 @@
 * numberOfType2Fish: the number of the second type of fish food that currently exists
 * numberOfType3Fish: the number of the third type of fish food that currently exists
 * numberOfPoisonFish: the number of the poison fish type of fish food that currently exists
+* isCheatModeOn: if cheat mode is on, user fish will not die
+* isGameOver: use to handle even while user win or lose
+### Method
