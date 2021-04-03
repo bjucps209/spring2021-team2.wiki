@@ -21,16 +21,32 @@ In addition, the user will be able to open a level  of the game and modify it us
   
 
 # File Format
-A level save file shall be a .txt file with the following format.
+A level save file will be a .txt file with the following format.
+1. Level Details   **L**   
+2. Obstacles       **OB**
+3. Orbs            **OR** 
+Line Delimiter = "/r" (CR)
 
+Attribute Delimiter= ","
    
 ***
-Format 
-Level Name, Level Difficulty, Level Image,  Level Enemy Fish, Boss Fish Present or No, Obstacles X and Y's, Orb X and Y's
+
+
+
+ 
 
 Example
 
-"The Aquarium", 1, Aquarium.png, 9, 1,(2,2),(4,8),(8,3),(56,90)
+**L** "The Aquarium",1, Aquarium.png,9 ,1
+
+**OB** `type` concrete, coordinate` 4,`y coordinate` 3 
+
+**OB** `type` , coordinate` 4,`y coordinate` 3 
+
+**OR** `type` health,`points`3 ,`x coordinate` 2, `y coordinate` 3  
+
+**OR** `type` health,`points`1 ,`x coordinate` 7, `y coordinate` 4 
+
 
 
 
