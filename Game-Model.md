@@ -34,12 +34,34 @@ The class have variable and method that will be used by most object
 * ChangeSpeedAndDirection() change speed and direction for each fish this method will be override by children class
 * updatePosition() update the position of the object
 # Fishes
-the class extends from AllObject class, all kind of fish class will extend this class
+Thisclass extends from AllObject class, all kind of fish class will extend this class
 ### Variables
 * initialDirection: use to decide to side to import the fish and its initial facing direction
 ### Methods
 * ChangeSpeedAndDirection(): override the method in parents class, changes speed and direction for each type of fish
 * randDirection(): randomly decide whether fish turning side or not
 * randSpeed(): randomly decide that fish is increasing or decreasing in speed.
+# Food
+This class extends from AllObject
+### Variables
+* dir: image for food
+* imageSize: tells how large is the area covered by the image
+### Methods
+ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for food
+# Obstacles
+This class extends from AllObject
+### Variables
+* dir: image for food
+* imageSize: tells how large is the area covered by the image
+# Shark
+This class extends from AllObject
+### Variables
+* dir: image for food
+* imageSize: tells how large is the area covered by the image
+# Mine
+This class extends from AllObject
+### Variables
+* dir: image for food
+* imageSize: tells how large is the area covered by the image
 
 
