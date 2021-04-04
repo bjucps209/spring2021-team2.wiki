@@ -1,1 +1,15 @@
-## Shubin Journal
+### Shubin Journal
+
+
+|    Date   | Hours |    What I did     | 
+|-------------|------------|-----------------|
+| 3/25         |3.5        |Had a Teams meeting to begin project proposal/Created project proposal                 |
+| 3/26        |1        |Meeting with Dr. Shaub                 |
+| 3/26        |2.5        |After the meeting, stayed on meeting with Jerry and changed project proposal based on Dr. Shaub’s comments      |
+| 3/27        |.5        |do some on model|
+| 3/29      |1        |Do some on model|
+| 3/30      |.3        |Do some on model                |
+| 4/2      |.5        |discuss what specifically what I still need|
+| 4/3      |4        |Worked on and completed Road Map, diagram, and final unit test.|
+| Total      |9.7|
+
