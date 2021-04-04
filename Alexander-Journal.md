@@ -11,5 +11,5 @@
 | 3/31      |2        |Started project Design Game Specification Page                 |
 | 4/2      |.5        |Worked more on Game Specification|
 | 4/3      |4        |Worked on and completed High Score Design. Also worked on GameSpecification.|
-| Total      |16 Hours|
+| Total      |16 Hours
 
