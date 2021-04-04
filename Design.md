@@ -8,4 +8,4 @@ Serialization Design
 [Level Builder Design](https://github.com/bjucps209/spring2021-team2/wiki/Level-Builder-Design)
 
 ### Graphics
-### Graphics: Alpha
+* Graphics: Alpha
