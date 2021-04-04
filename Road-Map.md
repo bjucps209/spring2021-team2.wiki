@@ -19,7 +19,7 @@
 
 Alpha Wed April 10
 Project | Management |	Type	|Developer|	Status
-|--------|--------|-------|------|
+|-------|--------    |-------   |------   |
 Alpha Push	|Required|	???	|Completed
 Screen Recording|	Required	|???|  ???
 Journals	|Required|	All	|???|
