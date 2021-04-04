@@ -1,8 +1,8 @@
 # Project overview
 ### Game
-* Features
+* [Features](https://github.com/bjucps209/spring2021-team2/wiki/Features)
 
-* Screenshots
+* [Screenshots](https://github.com/bjucps209/spring2021-team2/wiki/Screenshots)
 
 * [Project Proposal](https://github.com/bjucps209/spring2021-team2/wiki/Project-Proposal)
 
