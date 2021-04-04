@@ -19,10 +19,10 @@
 ### Log
 * [Alexander Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
 
-* [Shubin Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+* [Shubin Journal](https://github.com/bjucps209/spring2021-team2/wiki/Shubin-Journal)
 
-* [Patrick Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+* [Patrick Journal](https://github.com/bjucps209/spring2021-team2/wiki/Patrick-Journal)
 
-* [Ronald Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+* [Ronald Journal](https://github.com/bjucps209/spring2021-team2/wiki/Ronald-Journal)
 
 
