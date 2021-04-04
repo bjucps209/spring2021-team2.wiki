@@ -21,7 +21,6 @@
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 |Alpha Push	|Required|	???	|???|
-|Screen Recording|	Required	|???|  ???|
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
@@ -29,7 +28,6 @@
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 |Beta Push	|Required|	???	|???|
-|Screen Recording|	??? |???|  ???|
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
@@ -48,11 +46,13 @@ High Score Window
 
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-|Beta Push	|Required|	???	|???|
-|Screen Recording|	??? |???|  ???|
+|Release Candidate Push	|Required|	???	|???|
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
 |Assess Comments |Required|	???	|???|
 
 ### Final Release Candidate Wed April 28
+| Project Management	| Type| Developer|Status|
+|--------               |-----|----------|-------|
+|Final reversion 	|???|	All|???|
