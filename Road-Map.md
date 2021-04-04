@@ -5,7 +5,7 @@
 | Road Map| Required	| Shubin | Completed|
 |Class Diagram  | Required| Everyone  |Completed|
 | Game Specification   | Required| Alexander |Completed|
-| Design| Required| Each Person Gets One Document|????|
+| Design| Required| Each Person Gets One Document|Completed|
 | Journals| Required|  Everyone|Up to Date as of March 31|
 
 | Project Feature	| Type| Developer|Status|
@@ -14,7 +14,7 @@
 |High Scores | Required  | Alexander|Completed|
 | Serialization/Load-Save   |Required   | Menking |Complete|
 | Level Builder Design | Required  | Funderburk |Completed|
-| Method Stubs| Required   | Everyone|????|
+| Method Stubs| Required   | Everyone|Completed|
 | Journals| Required|  Everyone|Up to Date as of April 4|
 
 ### Alpha Wed April 10
