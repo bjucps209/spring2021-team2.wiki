@@ -17,9 +17,10 @@
 | Method Stubs| Required   | Everyone|????|
 | Journals| Required|  Everyone|Up to Date as of April 4|
 
-Alpha Wed April 10
+### Alpha Wed April 10
+
 | Project | Management |Type|Developer|	Status|
-|-------|--------    |-------   |------   |
+|---------|------------|--------------|-------|
 Alpha Push	|Required|	???	|Completed|
 Screen Recording|	Required	|???|  ???|
 Journals	|Required|	All	|???|
