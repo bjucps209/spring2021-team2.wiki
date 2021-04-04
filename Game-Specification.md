@@ -30,7 +30,7 @@ You are a fish trying to survive. This is the toughest part of the ocean as ever
 
 ## Gameplay
 
-In the game, you control one fish, which you will use to navigate throughout the ocean. You will have other fish in your way which you need to eat before you may advance to the next level. To advance, you must be bigger than all the other fish in the ocean. The player fish will be able to eat food which is scattered across the ocean, but watch out for mines which look similiar to the food. Eating a mine will kill you. The other danger you must be aware of is poisen fish. Poisen fish will kill you too if you are eaten by them.
+In the game, you control one fish, which you will use to navigate throughout the ocean. You will have other fish in your way which you need to eat before you may advance to the next level. To advance, you must be bigger than all the other fish in the ocean. The player fish will be able to eat food which is scattered across the ocean, but watch out for mines which look similiar to the food. Eating a mine will kill you. The other danger you must be aware of is poison fish. Poison fish will kill you too if you are eaten by them.
 
 ## Player Lives
 
@@ -38,7 +38,7 @@ Players start with three lives. When a player is defeated, that player will lose
 
 ## Level Design
 
-Each level will contain a base platform at the bottom of the screen. On either side of the base platform is a lava pit that consumes any bird or egg it touches. There will be several smaller platforms above the base platform. The base platform and about half of the other platforms will be spawn platforms. Birds can land on the platforms and walk on them.
+Each level will be a screen with the player being on the left of the screen. Enemy fish will come in through the right of the screen. Powerups and Obstacles will be randomly distributed throughout the screen.
 
 ## Player Death
 
@@ -113,8 +113,7 @@ This screen lists the 10 highest scores on file in order.
 
 ### Level Designer Screen
 
-This screen contains the level designer. Buttons place controls in the top right corner after which the user can place them on the given gray space to design a level. Controls can be deleted and after the user is done, he can exit the designer or save it to play on later.
-
+This screen contains the level designer. Buttons on the left place items on a given gray space after which the user can move them on the given gray space to design a level. 
 ## Cheat Mode
 
 When cheat mode is on, the players fish is not able to be eaten.
