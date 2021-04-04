@@ -25,3 +25,8 @@
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
+### Beta Wed April 17
+
+### Release Candidate Wed April 24
+
+### Final Release Candidate Wed April 28
