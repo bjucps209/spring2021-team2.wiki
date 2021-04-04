@@ -22,7 +22,7 @@ There is a poisen fish which may come up at any time after a certain level. No m
 
 ## Art Style
 
-The style will be in 2d and will represent an ocean. Fish will be swimming around the ocean and food and mines will be falling through the water. 
+The style will be in 2D and will represent an ocean. Fish will be swimming around the ocean and food and mines will be falling through the water. 
 
 ## Story
 
