@@ -24,6 +24,7 @@
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
+
 ### Beta Wed April 17
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
