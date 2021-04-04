@@ -75,7 +75,7 @@ The points are obtained by collecting food, killing a fish, and completion time.
 * Food - 1 point
 * Points for time is based on amount of time left in the level. 
 
-Level Progression
+# Level Progression
 
 Level 1 will be the easiest and level 3 will be the hardest, unless the bonus level is unlocked. The fish will be faster and bigger each level. Points can only be recorded if you finish the level. if you die before the level ends, your points will either go back to 0 (if you are on level 1) or go back to the previous amount of points. After 3 deaths, you will be terminated and the game will start over. 
 
