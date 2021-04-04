@@ -13,6 +13,16 @@
 
 * [Road Map](https://github.com/bjucps209/spring2021-team2/wiki/Road-Map)
 
-###Development
+### Development
 * [Test Plan](https://github.com/bjucps209/spring2021-team2/wiki/Test-Plan)
+
+### Log
+* [Alexander Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+
+* [Shubin Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+
+* [Patrick Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+
+* [Ronald Journal](https://github.com/bjucps209/spring2021-team2/wiki/Case-Journal)
+
 
