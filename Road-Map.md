@@ -4,7 +4,7 @@
 |--------               |-----|----------|-------|
 | Road Map| Required	| Shubin | Completed|
 |Class Diagram  | Required| Everyone  |Completed|
-| Game Specification   | Required| ???? |Completed|
+| Game Specification   | Required| Alexander |Completed|
 | Design| Required| Each Person Gets One Document|????|
 | Journals| Required|  Everyone|Up to Date as of March 31|
 
