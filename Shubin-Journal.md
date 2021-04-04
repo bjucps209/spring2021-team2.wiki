@@ -5,7 +5,7 @@
 |-------------|------------|-----------------|
 | 3/25         |3.5        |Had a Teams meeting to begin project proposal/Created project proposal                 |
 | 3/26        |1        |Meeting with Dr. Shaub                 |
-| 3/26        |2.5        |After the meeting, stayed on meeting with Jerry and changed project proposal based on Dr. Shaub’s comments      |
+| 3/26        |2.5        |After the meeting, stayed on meeting with Blake and changed project proposal based on Dr. Shaub’s comments      |
 | 3/27        |.5        |Do some on model|
 | 3/29      |1        |Do some on model|
 | 3/30      |.3        |Do some on model                |
