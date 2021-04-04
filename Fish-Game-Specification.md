@@ -57,23 +57,23 @@ The HUD (Heads Up Display) will be shown on the base platform for the player. It
 enter details about game controls
 
 If using arrow keys:
-Left - left arrow
-Right - right arrow
-Up - up arrow
-Down - arrow down
+* Left - left arrow
+* Right - right arrow
+* Up - up arrow
+* Down - arrow down
 
 If using mouse:
-Mouse (360 degrees)
+* Mouse (360 degrees)
 
 Scoring
 
 The points are obtained by collecting food, killing a fish, and completion time. The score will display at the top of the screen.
 
-Level 1 Fish - 1 point 
-Level 2 Fish - 2 points
-Level 3 Fish - 3 points
-Food - 1 point
-Points for time is based on amount of time left in the level. 
+* Level 1 Fish - 1 point 
+* Level 2 Fish - 2 points
+* Level 3 Fish - 3 points
+* Food - 1 point
+* Points for time is based on amount of time left in the level. 
 
 Level Progression
 
