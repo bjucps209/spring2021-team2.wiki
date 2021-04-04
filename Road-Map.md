@@ -11,8 +11,9 @@
 | Project Feature	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 | Class Diagram	| Required | Shubin |Completed
-|High Scores | Required  | Blake |Completed|
-| Serialization/Load-Save   | ???? | Serialization/Load-Save |????|
+|High Scores | Required  | Alexander|Completed|
+| Serialization/Load-Save   | Blake  | Serialization/Load-Save |????|
+| Level Builder Design | Blake  | Serialization/Load-Save |????|
 | Design| ???    | Ronald|????|
 | Journals| Required|  Everyone|Up to Date as of April 4|
 
