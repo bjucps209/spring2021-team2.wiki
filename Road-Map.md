@@ -24,11 +24,30 @@
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
+|Make Game Able to do basic work	|Required	|???	|???|
 
 ### Beta Wed April 17
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 |Beta Push	|Required|	???	|???|
+|Journals	|Required|	All	|???|
+|Road Map	|Required|	???	|???|
+|Update README	|Required	|???	|???|
+|Assess Comments |Required|	???	|???|
+|Title Screen||||
+|Scoring||||
+|About Screen||||
+|Difficulty Levels||||
+|Game Save/load||||
+|Level Designer||||
+
+
+
+### Release Candidate Wed April 24
+
+| Project Management	| Type| Developer|Status|
+|--------               |-----|----------|-------|
+|Release Candidate Push	|Required|	???	|???|
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
@@ -40,18 +59,11 @@
 |Game save/load|	|???|???|???
 |Select characters|	|???|???|???
 |High Score save/load	|???|???|???
-| Level Builder Design | ??? | ??? |????|
-
-High Score Window	
-### Release Candidate Wed April 24
-
-| Project Management	| Type| Developer|Status|
-|--------               |-----|----------|-------|
-|Release Candidate Push	|Required|	???	|???|
-|Journals	|Required|	All	|???|
-|Road Map	|Required|	???	|???|
-|Update README	|Required	|???	|???|
-|Assess Comments |Required|	???	|???|
+| Level Builder Design | ??? | ??? |????|	
+|Fish Health Value||||
+|Easter Eggs||||
+|Character Selection||||
+|Skills||||
 
 ### Final Release Candidate Wed April 28
 | Project Management	| Type| Developer|Status|
