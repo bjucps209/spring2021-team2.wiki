@@ -26,13 +26,11 @@ Insert Poisen Fish Image
 
 ## Art Style
 
-The art style is based off of the Joust arcade game from 1982. The 2D sprites were recreated based off of the sprites from the 1982 Joust game. Animations will be given to the player, buzzards, and pterodactyls.
+enter detail about style
 
 ## Story
 
-Welcome to Joust. On earth in the year 2050, the evil dictator Mik Gnoj Nu of North Aerok carried out a mass nuclear-holocaust of the planet earth, leaving nature to crumble. With lava pits opening up everywhere and reanimated dinosaurs now ruling the planet with their radiation-enhanced intellect and power, you and your mutated flying ostrich Ralph travel the hellscape searching and saving the last vestiges of humanity.
-
-However, the evil Un still has his evil lackeys (all named Mik) flying about on their evil mutated buzzards trying to subjugate all survivors with pterodactyls making their day even worse. As the hero of our story, it's your duty to end North Aerok's reign of terror by traversing danger-fraught levels, each with more enemies than the last all the while breaking the dropped eggs before they hatch into more trouble. Can you bring earth back from this radical nightmare?
+enter story
 
 ## Gameplay
 
@@ -60,20 +58,21 @@ The HUD (Heads Up Display) will be shown on the base platform for each player. I
 
 ## Game Controls
 
-Each ostrich can move left, right, and up. Due to gravity, the ostrich will have a downward force and will move down if not moving up by input. The max velocity of the ostrich up and down is 275 pixels per second. The wing flap lasts 0.1 seconds allowing the player to quickly change a downwards velocity to an upwards velocity. A single wing flap will increase the ostrich's upward acceleration by 1375 pixels per second squared for the duration of the wing flap.
+enter details about game controls
 
-Left - Pressing the A or left arrow key
-Right - Pressing the D or right arrow key
-Up - Pressing the W or up arrow key
-Down - Gravity
+Left - left arrow
+Right - right arrow
+Up - up arrow
+Down - arrow down
+
 Scoring
 
-The points are obtained by collecting eggs, killing a buzzard, or killing a pterodactyl. The score will display at the bottom of the screen.
+The points are obtained by collecting food, killing a fish, and completion time. The score will display at the top of the screen.
 
-Eggs - 250 points
-Buzzard - 500 points
-Pterodactyl - 1000 points
-A player's total points can be found with this formula: (eggsCollected * 250) + (buzzardsMurdered * 500) + (pterodactylsMassacred * 1000)
+Level 1 Fish - 1 point 
+Level 2 Fish - 2 points
+Level 3 Fish - 3 points
+Food - 1 point
 
 Level Progression
 
