@@ -1,1 +1,9 @@
 ### Patrick Journal
+
+|    Date   | Hours |    What I did     | 
+|-------------|------------|-----------------|
+| 3/25         |3.5        |Had a Teams meeting to begin project proposal/Created project proposal                 |               |
+| 3/26      |1.5        |Second meeting after Dr. Schaub comments on proposal|
+| 4/2 | 1 | Worked on serialization and file format |
+| 4/3 | 1.5 | Finished up serialization and file format for design |
+| Total      |7.5 |
