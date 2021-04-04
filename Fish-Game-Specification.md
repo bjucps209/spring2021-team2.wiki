@@ -6,7 +6,7 @@ This document contains the specifications of our Fish game.
 
 The player controls one fish. The player will be given an option to use either the mouse or the arrow keys.
 
-Insert Player Image
+![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback.png)
 
 There are three types of main fish for the opponent. The first fish is the smallest in size. It is worth 1 point if it is eaten by the player fish. It is also worth 1 point to the player health.
 
