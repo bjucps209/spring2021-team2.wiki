@@ -6,19 +6,19 @@ This document contains the specifications of our Fish game.
 
 The player controls one fish. The player will be given an option to use either the mouse or the arrow keys.
 
-![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback.png)
+Insert Player Image
 
 There are three types of main fish for the opponent. The first fish is the smallest in size. It is worth 1 point if it is eaten by the player fish. It is also worth 1 point to the player health.
 
-Insert level 1 Opponent Fish Image
+![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback.png)
 
 The second level of the opponent fish is the second largest fish. It is worth 2 points if eaten by the player fish. It is also worth 2 points to the player health.
 
-Insert Level 2 Opponent Fish Image
+![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback2.png)
 
 The third level of the opponent fish is the  largest fish. It is worth 3 points if eaten by the player fish. It is also worth 3 points to the player health.
 
-Insert Level 3 Opponent Fish Image
+![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback3.png)
 
 There is a poisen fish which may come up at any time after a certain level. No matter what the players health is, if it eats the player fish, the player health goes completely down.
 
