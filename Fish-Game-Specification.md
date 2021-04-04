@@ -79,39 +79,39 @@ The points are obtained by collecting food, killing a fish, and completion time.
 
 Level 1 will be the easiest and level 3 will be the hardest, unless the bonus level is unlocked. The fish will be faster and bigger each level. Points can only be recorded if you finish the level. if you die before the level ends, your points will either go back to 0 (if you are on level 1) or go back to the previous amount of points. After 3 deaths, you will be terminated and the game will start over. 
 
-Title Screen
+### Title Screen
 
 The first screen seen by players when they load the game will be the title screen. The title screen will have five buttons. The first button will take the player to the single player screen. The second will display the help screen. The third button will show the about screen. The fourth button will go to the high score screen. The fifth button will go to the level designer.
 
-Single Player Screen
+### Single Player Screen
 
 The single player screen will have a button to start a new game, a load button to start from a saved file, a button to turn off and on cheat mode, and a page which lets you choose the difficulty.
 
-Help Screen
+### Help Screen
 
 This screen will show directions and shows helpful information to inform the player about how to play and win the game. 
 
-Progression Screen
+### Progression Screen
 
 Contains info about game progression.
 
-Player/Controls Screen
+### Player/Controls Screen
 
 Explains how to play.
 
-Enemies Screen
+### Enemies Screen
 
 Contains buttons that lead to screens of info for the different types of fish and traps.
 
-About Screen
+### About Screen
 
 This screen will credit the programmers who worked on the game.
 
-High Score Screen
+### High Score Screen
 
 This screen lists the 10 highest scores on file in order.
 
-Level Designer Screen
+### Level Designer Screen
 
 This screen contains the level designer. Buttons place controls in the top right corner after which the user can place them on the given gray space to design a level. Controls can be deleted and after the user is done, he can exit the designer or save it to play on later.
 
