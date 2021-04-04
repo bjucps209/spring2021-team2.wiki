@@ -6,7 +6,7 @@
 |Class Diagram  | Required| Everyone  |Completed|
 | Game Specification   | Required| Alexander |Completed|
 | Design| Required| Each Person Gets One Document|Completed|
-| Journals| Required|  Everyone|Up to Date as of March 31|
+| Journals| Required|  Everyone|Up to Date as of April 4|
 
 | Project Feature	| Type| Developer|Status|
 |--------               |-----|----------|-------|
@@ -15,7 +15,6 @@
 | Serialization/Load-Save   |Required   | Menking |Complete|
 | Level Builder Design | Required  | Funderburk |Completed|
 | Method Stubs| Required   | Everyone|Completed|
-| Journals| Required|  Everyone|Up to Date as of April 4|
 
 ### Alpha Wed April 10
 | Project Management	| Type| Developer|Status|
