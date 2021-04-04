@@ -9,3 +9,16 @@ Date	Hours	What I did
 3/31	2	Started project Design Game Specification Page
 4/2	.5	Worked more on Game Specification
 4/3	4	Worked on and completed High Score Design. Also worked on GameSpecification. 
+
+
+|    Date   | Hours |    What I did     | 
+|-------------|------------|-----------------|
+| 3/25         |3.5        |Had a Teams meeting to begin project proposal/Created project proposal                 |
+| 3/26        |1        |                 |
+| 3/26        |2.5        |                 |
+| 3/27        |.5        |                 |
+| 3/29      |1        |                 |
+| 3/31      |2        |                 |
+| 4/2      |.5        |Software=@(#)ImageMagick 4.2.9 99/09/01 cristy@mystic.es.dupont.com|
+| 4/3      |4        |tSignature=3248a69c033c15e46356a9ecb996c652|
+
