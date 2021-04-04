@@ -1,6 +1,8 @@
+### Road Map
+### Design Friday April 4
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-| Road Map| Required	| ???? | Completed|
+| Road Map| Required	| Shubin | Completed|
 |Class Diagram  | Required| Everyone  |Completed|
 | Game Specification   | Required| ???? |Completed|
 | Design| Required| Each Person Gets One Document|Completed|
@@ -13,3 +15,5 @@
 | Serialization/Load-Save   | ???? | Serialization/Load-Save |????|
 | Design| ???    | Ronald|????|
 | Journals| Required|  Everyone|Up to Date as of April 4|
+
+
