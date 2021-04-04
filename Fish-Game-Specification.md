@@ -6,8 +6,6 @@ This document contains the specifications of our Fish game.
 
 The player controls one fish. The player will be given an option to use either the mouse or the arrow keys.
 
-Insert Player Image
-
 There are three types of main fish for the opponent. The first fish is the smallest in size. It is worth 1 point if it is eaten by the player fish. It is also worth 1 point to the player health.
 
 ![](https://github.com/bjucps209/spring2021-team2/blob/main/javafx_project_template/src/FishPicture/FirstStageUsage/noback.png)
@@ -22,15 +20,13 @@ The third level of the opponent fish is the  largest fish. It is worth 3 points 
 
 There is a poisen fish which may come up at any time after a certain level. No matter what the players health is, if it eats the player fish, the player health goes completely down.
 
-Insert Poisen Fish Image
-
 ## Art Style
 
-enter detail about style
+The style will be in 2d and will represent an ocean. Fish will be swimming around the ocean and food and mines will be falling through the water. 
 
 ## Story
 
-enter story
+You are a fish trying to survive. This is the toughest part of the ocean as everyone is out to eat you. You find food, but may not be able to reach it without another fish attacking you.
 
 ## Gameplay
 
@@ -54,16 +50,20 @@ In single player mode, the game will run on the local computer (Internet connect
 
 Heads Up Display
 
-The HUD (Heads Up Display) will be shown on the base platform for each player. It will show the players current score and number of lives.
+The HUD (Heads Up Display) will be shown on the base platform for the player. It will show the players current score and number of lives remaining.
 
 ## Game Controls
 
 enter details about game controls
 
+If using arrow keys:
 Left - left arrow
 Right - right arrow
 Up - up arrow
 Down - arrow down
+
+If using mouse:
+Mouse (360 degrees)
 
 Scoring
 
@@ -73,30 +73,23 @@ Level 1 Fish - 1 point
 Level 2 Fish - 2 points
 Level 3 Fish - 3 points
 Food - 1 point
+Points for time is based on amount of time left in the level. 
 
 Level Progression
 
-Joust progressively gets harder as the player completes more waves. A wave is made more difficult by changing the amount of buzzards that spawn in that wave. More pterodactyls will also spawn as the player progresses. The player starts at wave 0 (unless they select another difficulty) and progresses to wave 99. Upon completing wave 99, the player will be sent back to wave 0.
+Level 1 will be the easiest and level 3 will be the hardest, unless the bonus level is unlocked. The fish will be faster and bigger each level. Points can only be recorded if you finish the level. if you die before the level ends, your points will either go back to 0 (if you are on level 1) or go back to the previous amount of points. After 3 deaths, you will be terminated and the game will start over. 
 
 Title Screen
 
-The first screen seen by players when they load the game will be the title screen. The title screen will have five buttons. The first button will take the player to the single player screen. The second will display the help screen. The third button will show the about screen. The fourth button will go to the high score screen. The fifth button will go to the level designer. Every screen except the title screen will have a button at the bottom that will take the player to the previous screen.
+The first screen seen by players when they load the game will be the title screen. The title screen will have five buttons. The first button will take the player to the single player screen. The second will display the help screen. The third button will show the about screen. The fourth button will go to the high score screen. The fifth button will go to the level designer.
 
 Single Player Screen
 
-The single player screen will have a button to start a new game, a saves area to start from a save file, a button that goes to the custom stages screen, a button to turn off and on cheat mode, and a textbox to set difficulty.
-
-Custom Stage Screen
-
-This screen has a listbox of buttons that start new games in the listed custom stages.
-
-Multiplayer Start Game Screen
-
-The first player to join the server will be the host. The multiplayer start game screen will display a cheat mode toggle switch and a start game button to the host only. The host can also choose what difficulty to start the game at with a text box. Non-hosts can leave the server or wait for the host to start the game. The start game button will take each player on the server to the game itself.
+The single player screen will have a button to start a new game, a load button to start from a saved file, a button to turn off and on cheat mode, and a page which lets you choose the difficulty.
 
 Help Screen
 
-This screen will have a slideshow that shows helpful information to inform the player about how to play and win the game. There will be a buttons leading to the progression screen, player/controls screen, enemies screen, and scoring screen.
+This screen will show directions and shows helpful information to inform the player about how to play and win the game. 
 
 Progression Screen
 
@@ -104,19 +97,19 @@ Contains info about game progression.
 
 Player/Controls Screen
 
-Contains info about the player ostrich and explains how to play.
+Explains how to play.
 
 Enemies Screen
 
-Contains buttons that lead to screens of info for buzzards, eggs, and pterodactyls.
+Contains buttons that lead to screens of info for the different types of fish and traps.
 
 About Screen
 
-This screen will credit the programmers who worked on the game and list the story.
+This screen will credit the programmers who worked on the game.
 
 High Score Screen
 
-This screen lists the high scores on file in order.
+This screen lists the 10 highest scores on file in order.
 
 Level Designer Screen
 
@@ -125,10 +118,6 @@ This screen contains the level designer. Buttons place controls in the top right
 ## Cheat Mode
 
 When cheat mode is on, the players fish is not able to be eaten.
-
-## Custom Stages Mode
-
-In custom stages mode, the player does not have the ability to save and load. This is a bonus mode created as an simply as an endurance test.
 
 ## Technical Description
 
