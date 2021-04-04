@@ -6,7 +6,7 @@
 |Class Diagram  | Required| Everyone  |Completed|
 | Game Specification   | Required| Alexander |Completed|
 | Design| Required| Each Person Gets One Document|Completed|
-| Journals| Required|  Everyone|Up to Date as of April 4|
+| Journals| Required|  Everyone|Up to Date as of April 3|
 
 | Project Feature	| Type| Developer|Status|
 |--------               |-----|----------|-------|
