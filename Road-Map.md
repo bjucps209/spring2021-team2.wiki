@@ -18,10 +18,10 @@
 | Journals| Required|  Everyone|Up to Date as of April 4|
 
 Alpha Wed April 10
-| Project | Management |	Type	|Developer|	Status
+| Project | Management |Type|Developer|	Status|
 |-------|--------    |-------   |------   |
-Alpha Push	|Required|	???	|Completed
-Screen Recording|	Required	|???|  ???
+Alpha Push	|Required|	???	|Completed|
+Screen Recording|	Required	|???|  ???|
 Journals	|Required|	All	|???|
 Road Map	|Required|	???	|???|
 Update README	|Required	|???	|???|
