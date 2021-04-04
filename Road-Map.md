@@ -12,7 +12,7 @@
 |--------               |-----|----------|-------|
 | Class Diagram	| Required | Shubin |Completed
 |High Scores | Required  | Alexander|Completed|
-| Serialization/Load-Save   |Required   | Menking |????|
+| Serialization/Load-Save   |Required   | Menking |Complete|
 | Level Builder Design | Required  | Funderburk |????|
 | Method Stubs| Required   | Everyone|????|
 | Journals| Required|  Everyone|Up to Date as of April 4|
