@@ -1,3 +1,5 @@
+Fish Game
+
 # Project overview
 ### Game
 * [Features](https://github.com/bjucps209/spring2021-team2/wiki/Features)
