@@ -4,6 +4,8 @@ This document contains the specifications of our Fish game.
 
 ## Characters and Objects
 
+Images are currently circles for original testing and will be changed to fish later. 
+
 The player controls one fish. The player will be given an option to use either the mouse or the arrow keys.
 
 There are three types of main fish for the opponent. The first fish is the smallest in size. It is worth 1 point if it is eaten by the player fish. It is also worth 1 point to the player health.
@@ -114,6 +116,7 @@ This screen lists the 10 highest scores on file in order.
 ### Level Designer Screen
 
 This screen contains the level designer. Buttons on the left place items on a given gray space after which the user can move them on the given gray space to design a level. 
+
 ## Cheat Mode
 
 When cheat mode is on, the players fish is not able to be eaten.
