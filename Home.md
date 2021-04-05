@@ -9,7 +9,7 @@
 ### Design
 * [Design](https://github.com/bjucps209/spring2021-team2/wiki/Design)
 
-[Game Specification](https://github.com/bjucps209/spring2021-team2/wiki/Game-Specification)
+* [Game Specification](https://github.com/bjucps209/spring2021-team2/wiki/Game-Specification)
 
 * [Road Map](https://github.com/bjucps209/spring2021-team2/wiki/Road-Map)
 
