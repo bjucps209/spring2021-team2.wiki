@@ -68,3 +68,10 @@
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 |Final reversion 	|???|	All|???|
+
+
+## Developer Ownership's
+* Game Object Model - Jerry
+* Serialization - Patrick
+* High Scores - Blake
+* Level Builder - Gunnar
