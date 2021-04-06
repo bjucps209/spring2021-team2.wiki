@@ -23,7 +23,7 @@ Fish Game
 
 * [Shubin Journal](https://github.com/bjucps209/spring2021-team2/wiki/Shubin-Journal)
 
-* [Patrick Journal](https://github.com/bjucps209/spring2021-team2/wiki/Menking-Journal)
+* [Menking Journal](https://github.com/bjucps209/spring2021-team2/wiki/Menking-Journal)
 
 * [Ronald Journal](https://github.com/bjucps209/spring2021-team2/wiki/Funderburk-Journal)
 
