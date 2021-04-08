@@ -11,5 +11,6 @@
 | 3/30      |.3        |Do some on model                |
 | 4/2      |.5        |discuss what specifically what I still need|
 | 4/3      |4        |Worked on and completed Road Map, diagram, and final unit test.|
-| Total      |9.7|
+| 4/8      |4        |Worked on model|
+| Total      |13.7|
 
