@@ -5,4 +5,5 @@
 | 3/27        |2      |Worked fixing project proposal|
 | 3/29      |1        |Met with Blake in classroom to discuss Project Design/After class set up git and edited repository|
 | 4/3     |6     |Worked on and completed Level Designer design work. Also worked on Game Specification.|
-| Current Total      |15.5|
+|4/7      |2|  Completed Level Designer GUI and did some planning regarding Level Designer Model functions|
+| Current Total      |17.5|
