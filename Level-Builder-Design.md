@@ -42,7 +42,7 @@ Example
 
 **OB** `type` concrete, coordinate` 4,`y coordinate` 3 
 
-**OB** `type` , coordinate` 4,`y coordinate` 3 
+**OB** `type` concrete, coordinate` 4,`y coordinate` 3 
 
 **OR** `type` health,`points`3 ,`x coordinate` 2, `y coordinate` 3  
 
