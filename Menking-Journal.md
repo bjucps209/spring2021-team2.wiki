@@ -6,4 +6,5 @@
 | 3/26      |1.5        |Second meeting after Dr. Schaub comments on proposal|
 | 4/2 | 1 | Worked on serialization and file format |
 | 4/3 | 1.5 | Finished up serialization and file format for design |
-| Total      |7.5 |
+|4/9 | 0.7 | Worked on the serialization methods for each model object |
+| Total      |8.1 |
