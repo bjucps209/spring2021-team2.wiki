@@ -76,5 +76,5 @@
 ## Developer Ownership's
 * Game Object Model - Jerry
 * Serialization - Patrick
-* High Scores - Blake 
+* High Scores - Blake - 8-28 Hours Left
 * Level Builder - Gunnar
