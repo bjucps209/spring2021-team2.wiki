@@ -25,6 +25,8 @@
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
 |Make Game Able to do basic work	|Required	|???	|???|
+|Make Game Able to do basic work	|Required	|???	|???|
+|Make Game Able to do basic work	|Required	|???	|???|
 
 ### Beta Wed April 17
 | Project Management	| Type| Developer|Status|
