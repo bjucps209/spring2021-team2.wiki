@@ -12,5 +12,7 @@
 | 4/2      |.5        |discuss what specifically what I still need|
 | 4/3      |4        |Worked on and completed Road Map, diagram, and final unit test.|
 | 4/8      |4        |Worked on model|
-| Total      |13.7|
+| 4/9      |4        |Worked on model|
+| 4/10      |6        |Worked on the model, and fxml file, try to make game works|
+| Total      |23.7|
 
