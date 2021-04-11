@@ -46,6 +46,7 @@ The class have variable and method that will be used by most object
 ### Methods
 * ChangeSpeedAndDirection() change speed and direction for each fish this method will be override by children class
 * updatePosition() update the position of the object
+* drawCircle() use x and y draw a circle image
 # Fishes
 Thisclass extends from AllObject class, all kind of fish class will extend this class
 ### Variables
@@ -73,26 +74,6 @@ This class extends from AllObject
 * imageSize: tells how large is the area covered by the image
 # Mine
 This class extends from AllObject
-### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
-# FishType1
-This class extends from Fishes
-### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
-# FishType2
-This class extends from Fishes
-### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
-# FishType3
-This class extends from Fishes
-### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
-# PoisonFish
-This class extends from Fishes
 ### Variables
 * dir: image for food
 * imageSize: tells how large is the area covered by the image
