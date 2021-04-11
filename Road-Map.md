@@ -19,14 +19,14 @@
 ### Alpha Wed April 10
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-|Alpha Push	|Required|	???	|???|
+|Alpha Push	|Required|	All	|Completed|
 |High Scores Progress|Required|Alexander|Completed|
-|Journals	|Required|	All	|???|
-|Road Map	|Required|	???	|???|
-|Update README	|Required	|???	|???|
-|Make Game Able to do basic work	|Required	|???	|???|
-|Make Game Able to do basic work	|Required	|???	|???|
-|Make Game Able to do basic work	|Required	|???	|???|
+|Journals	|Required|	All	|Completed|
+|Road Map	|Required|	Shubin	|Completed|
+|Make Game Able to do basic work - model	|Required	|Shubin	|basic Method is implemented, but can't play yet |
+|Make Game Able to do basic work - High score	|Required	|Alexander|Completed|
+|Make Game Able to do basic work - level design	|Required	|Funderburk 	|Completed|
+|Make Game Able to do basic work - Serialization/Load-Save	|Required	|Menking 	|Completed|
 
 ### Beta Wed April 17
 | Project Management	| Type| Developer|Status|
