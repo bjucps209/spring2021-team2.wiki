@@ -20,7 +20,7 @@
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
 |Alpha Push	|Required|	???	|???|
-|High Scores Progress|Required|Alexander|Done|
+|High Scores Progress|Required|Alexander|Completed|
 |Journals	|Required|	All	|???|
 |Road Map	|Required|	???	|???|
 |Update README	|Required	|???	|???|
