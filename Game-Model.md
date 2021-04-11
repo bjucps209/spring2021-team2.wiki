@@ -12,8 +12,14 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * numberOfType2Fish: the number of the second type of fish food that currently exists
 * numberOfType3Fish: the number of the third type of fish food that currently exists
 * numberOfPoisonFish: the number of the poison fish type of fish food that currently exists
+* limitOfFood: limitation of how many foods can appear on the screen.
+* limitOfType1Fish: limitation of how many fish1 can appear on the screen.
+* limitOfType2Fish: limitation of how many fish2 can appear on the screen.
+* limitOfType3Fish: limitation of how many fish3 can appear on the screen.
+* limitOfPosionFish: limitation of how many poison fish appear on the screen.
 * isCheatModeOn: if cheat mode is on, user fish will not die
 * isGameOver: use to handle even while user win or lose
+* user: this object is user fish
 ### Methods
 * Fishmeet(): handle while two fish touch each other
 * blockingArea(): block the area that do not allow user to swim cross
@@ -25,6 +31,10 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * sharkpass(): delete everything on the way the shark passed
 * load(): read the file give the user chance to play the game he saved
 * save(): save the current state of game
+* userfishcollision() use to handle user fish collision with other fish
+* circleChecking(int[] circle1, int[] circle2) because all object is circle like shape, check is two objects overlap
+* situationHandle(AllObject firstobject, AllObject secondObject) handle all the things that may touch together
+* increaseSize() fish grow size
 # AllObject
 The class have variable and method that will be used by most object
 ### Variables
