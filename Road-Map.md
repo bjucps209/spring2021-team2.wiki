@@ -23,7 +23,8 @@
 |High Scores Progress|Required|Alexander|Completed|
 |Journals	|Required|	All	|Completed|
 |Road Map	|Required|	Shubin	|Completed|
-|Make Game Able to do basic work - model	|Required	|Shubin	|basic Method is implemented, but can't play yet |
+|Screen record	|Required|	Shubin	|Completed|
+|Make Game Able to do basic work - model	|Required	|Shubin	|Completed |
 |Make Game Able to do basic work - High score	|Required	|Alexander|Completed|
 |Make Game Able to do basic work - level design	|Required	|Funderburk 	|Completed|
 |Make Game Able to do basic work - Serialization/Load-Save	|Required	|Menking 	|Completed|
