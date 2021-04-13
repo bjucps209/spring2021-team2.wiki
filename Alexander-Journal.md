@@ -15,5 +15,7 @@
 |4/6|1|Worked on High Scores|
 |4/9|4|Completed Model of High Scores including testing. Started View|
 |4/10|2|Worked on View for High Scores|
-| Total|22|
+4/12|.5|Updated README.md|
+4/13|.5|Updated README.md|
+| Total|23|
 
