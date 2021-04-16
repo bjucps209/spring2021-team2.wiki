@@ -15,7 +15,9 @@
 |4/6|1|Worked on High Scores|
 |4/9|4|Completed Model of High Scores including testing. Started View|
 |4/10|2|Worked on View for High Scores|
-4/12|.5|Updated README.md|
-4/13|.5|Updated README.md|
-| Total|23|
+|4/12|.5|Updated README.md|
+|4/13|.5|Updated README.md|
+|4/15|1|Improved HighScores design|
+|4/16|2|Completed Basic High Scores, able to read from txt file and shows in HighScores page|
+|Total|26|
 
