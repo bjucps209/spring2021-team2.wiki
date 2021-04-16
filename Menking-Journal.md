@@ -7,4 +7,5 @@
 | 4/2 | 1 | Worked on serialization and file format |
 | 4/3 | 1.5 | Finished up serialization and file format for design |
 |4/9 | 0.7 | Worked on the serialization methods for each model object |
-| Total      |8.1 |
+4/15 | 1 | Cleaned up serialization logic |
+| Total      |9.1 |
