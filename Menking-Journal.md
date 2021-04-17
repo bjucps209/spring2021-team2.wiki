@@ -8,4 +8,5 @@
 | 4/3 | 1.5 | Finished up serialization and file format for design |
 |4/9 | 0.7 | Worked on the serialization methods for each model object |
 4/15 | 1 | Cleaned up serialization logic |
-| Total      |9.1 |
+4/16 | 2.2 | Wrote logic for saving, handling the pause and save keypresses and pseudo-coded loading until we can figure out how we're loading levels into the model |
+| Total      |11.3 |
