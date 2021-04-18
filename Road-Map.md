@@ -40,7 +40,7 @@
 |Model design|Required|Shubin|Completed|
 |High Scores Screen|Required|Alexander|Completed|
 |Game Save/load||||
-|Level Designer||||
+|Level Designer|Required|Funderburk|Completed|
 
 
 
