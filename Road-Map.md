@@ -39,6 +39,7 @@
 |Assess Comments |Required|	???	|???|
 |Title Screen||||
 |Scoring||||
+|High Scores Screen|Required|Alexander|Completed|
 |About Screen||||
 |Difficulty Levels||||
 |Game Save/load||||
