@@ -15,4 +15,5 @@
 | 4/9      |4        |Worked on model|
 | 4/10      |6        |Worked on the model, and fxml file, try to make game works|
 | 4/13      |1.3      |record video, update read me, fxml file, update road map, Alpha push|
-| Total      |25|
+| 4/18      |8      |record video, fxml file, model updata|
+| Total      |32|
