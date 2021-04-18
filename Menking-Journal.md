@@ -9,4 +9,5 @@
 |4/9 | 0.7 | Worked on the serialization methods for each model object |
 4/15 | 1 | Cleaned up serialization logic |
 4/16 | 2.2 | Wrote logic for saving, handling the pause and save keypresses and pseudo-coded loading until we can figure out how we're loading levels into the model |
-| Total      |11.3 |
+4/17 | 2.5 | Read through changes, updated serialization, helped teammate a little
+| Total      |13.8 |
