@@ -32,16 +32,13 @@
 ### Beta Wed April 17
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-|Beta Push	|Required|	???	|???|
-|Journals	|Required|	All	|???|
-|Road Map	|Required|	???	|???|
-|Update README	|Required	|???	|???|
-|Assess Comments |Required|	???	|???|
-|Title Screen||||
-|Scoring||||
+|Beta Push	|Required|	All	|Completed|
+|Journals	|Required|	All	|Completed|
+|Road Map	|Required|	All	|Completed|
+|Update README	|Required	|All	|Completed|
+|Title Screen| Required | All| Hight Scores and Model |
+|Model design|Required|Shubin|Completed|
 |High Scores Screen|Required|Alexander|Completed|
-|About Screen||||
-|Difficulty Levels||||
 |Game Save/load||||
 |Level Designer||||
 
