@@ -10,4 +10,5 @@
 4/15 | 1 | Cleaned up serialization logic |
 4/16 | 2.2 | Wrote logic for saving, handling the pause and save keypresses and pseudo-coded loading until we can figure out how we're loading levels into the model |
 4/17 | 2.5 | Read through changes, updated serialization, helped teammate a little
-| Total      |13.8 |
+4/20 | 2 | attempted to update model to allow for dynamic loading, still working on that
+| Total      |15.8 |
