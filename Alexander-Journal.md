@@ -19,5 +19,8 @@
 |4/13|.5|Updated README.md|
 |4/15|1|Improved HighScores design|
 |4/16|2|Completed Basic High Scores, able to read from txt file and shows in HighScores page|
-|Total|26|
+|4/20|2|Updated High Scores Design|
+|4/21|1|Updated High Scores Design|
+|4/23|1|Created a Help Page|
+|Total|30|
 
