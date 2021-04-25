@@ -48,23 +48,20 @@
 
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-|Release Candidate Push	|Required|	???	|???|
-|Journals	|Required|	All	|???|
-|Road Map	|Required|	???	|???|
-|Update README	|Required	|???	|???|
-|Assess Comments |Required|	???	|???|
+|Release Candidate Push	|Required|	Shubin	|Completed|
+|Journals	|Required|	All	|Completed|
+|Road Map	|Required|	All		|Completed|
+|Update README	|Required	|All	|Completed|
 
 | Feature		| Type	| Developer	|Status|
 |--------               |-----|----------|-------|
-|Load/Save Methods Revised|	|???|???|???
-|Game save/load|	|???|???|???
-|Select characters|	|???|???|???
-|High Score save/load	|???|???|???
-| Level Builder Design | ??? | ??? |????|	
-|Fish Health Value||||
-|Easter Eggs||||
-|Character Selection||||
-|Skills||||
+|Title Screen|	|B-Level|All|Mostly Completed|
+|Load/Save Methods Revised|B-Level	|B-Level|Menking 	|???
+|High Score save/load	|B-Level|???|???
+| Level Builder Design | B-Level |Alexander |Completed|	
+| Help screen | B-Level |Alexander |Completed|
+|Fish Health Value|A-Level|Shubin|Bug contains|
+|Easter Eggs|A-Level|Shubin|Posion Fish include|
 
 ### Final Release Candidate Wed April 28
 | Project Management	| Type| Developer|Status|
