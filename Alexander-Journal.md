@@ -23,5 +23,6 @@
 |4/21|1|Updated High Scores Design|
 |4/23|1|Created a Help Page|
 |4/24|1|Worked on Game design|
-|Total|31|
+|4/24|1|Updated Main window and Help screens|
+|Total|32|
 
