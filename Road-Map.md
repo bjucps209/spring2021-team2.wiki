@@ -56,9 +56,9 @@
 | Feature		| Type	| Developer	|Status|
 |--------               |-----|----------|-------|
 |Title Screen|	|B-Level|All|Mostly Completed|
-|Load/Save Methods Revised|B-Level	|B-Level|Menking 	|???
-|High Score save/load	|B-Level|???|???
-| Level Builder Design | B-Level |Alexander |Completed|	
+|Load/Save Methods Revised|B-Level	|B-Level|Menking 	|Completed
+|High Score save/load	|B-Level|Alexander |Completed
+| Level Builder Design | B-Level |Funderburk 	|Completed|	
 | Help screen | B-Level |Alexander |Completed|
 |Fish Health Value|A-Level|Shubin|Bug contains|
 |Easter Eggs|A-Level|Shubin|Posion Fish include|
