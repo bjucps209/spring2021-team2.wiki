@@ -12,4 +12,5 @@
 4/17 | 2.5 | Read through changes, updated serialization, helped teammate a little
 4/20 | 2 | attempted to update model to allow for dynamic loading, still working on that
 4/21 | 3.7 | created new constructor to allow for the loading of files into the model.
-| Total      |19.5 |
+4/22 | 2 | worked on the constructor for saving
+| Total      |21.5 |
