@@ -8,9 +8,9 @@
 |4/7      |2|  Completed Level Designer GUI and did some planning regarding Level Designer Model functions.|
 |4/9   |8   |  Worked on Level Designer Model  and did some talking with Jerry over the game model. |   
 |4/17  |10| Worked on Level Designer Bugs and finished saving |
-|4/20| 5| Worked on Rewriting some of the code to allow a cleaner GUI| 
-|4/21| 2| Worked on bugs caused on 4/20| 
-|4/22| 2| Worked on Option Buttons| 
+|4/20| 2| Worked on Rewriting some of the code to allow a cleaner GUI| 
+|4/21| 1| Worked on bugs caused on 4/20| 
+|4/22| .5| Worked on Option Buttons| 
 |4/23 |1| Had meeting with team and made sure we were all on the same page| 
 |4/24| 10| Finished Up Level Designer| 
-| Current Total:      |**55.5**|
+| Current Total:      |**49.5**|
