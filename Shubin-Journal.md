@@ -17,5 +17,5 @@
 | 4/13      |1.3      |record video, update read me, fxml file, update road map, Alpha push|
 | 4/18      |8      |record video, fxml file, model updata|
 | 4/23      |2      |Worked on model|
-| 4/24      |6      |Worked on model|
+| 4/24      |6      |Worked on model, video, road map, readme updata|
 | Total      |40|
