@@ -13,6 +13,4 @@
 |4/22| 2| Worked on Option Buttons| 
 |4/23 |1| Had meeting with team and made sure we were all on the same page| 
 |4/24| 10| Finished Up Level Designer| 
-
-
 | Current Total:      |**55.5**|
