@@ -14,4 +14,5 @@
 4/21 | 3.7 | created new constructor to allow for the loading of files into the model.
 4/22 | 2 | worked on the constructor for saving
 4/23 | 3 | worked on saving file paths
-| Total      |24.5 |
+4/24 | 2 | worked on loading logic
+| Total      |26.5 |
