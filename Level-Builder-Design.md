@@ -23,8 +23,8 @@ In addition, the user will be able to open a level  of the game and modify it us
 # File Format
 A level save file will be a .txt file with the following format.
 1. Level Details   **L**   
-2. Obstacles       **OB**
-3. Orbs            **OR** 
+2. Obstacles or Fish      **O**
+3
 
 Line Delimiter = "/r" (CR)(13)
 
@@ -40,13 +40,13 @@ Example
 
 **L** "The Aquarium",1, Aquarium.png,9 ,1
 
-**OB** `type` concrete, coordinate` 4,`y coordinate` 3 
+**O** `type` concrete, coordinate` 4,`y coordinate` 3 
 
-**OB** `type` concrete, coordinate` 4,`y coordinate` 3 
+**O** `type` concrete, coordinate` 4,`y coordinate` 3 
 
-**OR** `type` health,`points`3 ,`x coordinate` 2, `y coordinate` 3  
+**O** `type` fish 1 ,`x coordinate` 2, `y coordinate` 3  
 
-**OR** `type` health,`points`1 ,`x coordinate` 7, `y coordinate` 4 
+**O** `type` fish 11,`x coordinate` 7, `y coordinate` 4 
 
 
 
@@ -56,4 +56,6 @@ Example
 
 
 # Links to Model Classes 
+
+
 
