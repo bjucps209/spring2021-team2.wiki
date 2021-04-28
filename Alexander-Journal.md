@@ -24,5 +24,9 @@
 |4/23|1|Created a Help Page|
 |4/24|1|Worked on Game design|
 |4/24|1|Updated Main window and Help screens|
-|Total|32|
+|4/25|1|Worked on design of how to play|
+|4/26|1|Worked on design of how to play|
+|4/26|1|Worked on High Scores screen|
+|4/27|3|Worked on design of Title page, Help screen, and High Scores screen|
+|Total|38|
 
