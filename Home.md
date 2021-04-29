@@ -27,4 +27,4 @@ Fish Game
 
 * [Ronald Journal](https://github.com/bjucps209/spring2021-team2/wiki/Funderburk-Journal)
 
-
+![Title Screen](https://github.com/bjucps209/spring2021-team2/blob/main/TitleScreen.JPG)
