@@ -41,6 +41,8 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * load(): read the file give the user chance to play the game he saved
 * save(): save the current state of game
 * situationHandle(AllObject firstobject, AllObject secondObject) handle all the things that may touch together
+* userFishOutOfScreenChecker()check userfish out of screen and take it back
+* updataDS()updata diection and speed for each object
 # AllObject
 The class have variable and method that will be used by most object
 ### Variables
@@ -49,39 +51,61 @@ The class have variable and method that will be used by most object
 * speed: the speed of the object
 * size: the size of the object
 * direction: the direction of the object facing
+* id: fish Id
+* objtype: fish type
 ### Methods
 * ChangeSpeedAndDirection() change speed and direction for each fish this method will be override by children class
 * updatePosition() update the position of the object
-* drawCircle() use x and y draw a circle image
+* getRectangle() use x and y draw a rectangle image
 # Fishes
 Thisclass extends from AllObject class, all kind of fish class will extend this class
 ### Variables
 * initialDirection: use to decide to side to import the fish and its initial facing direction
 ### Methods
 * ChangeSpeedAndDirection(): override the method in parents class, changes speed and direction for each type of fish
+* randChangeSpeedAndDirection(): override parent class;
 * randDirection(): randomly decide whether fish turning side or not
 * randSpeed(): randomly decide that fish is increasing or decreasing in speed.
+* eat(AllObject a) handle eat event
 # Food
 This class extends from AllObject
 ### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
 ### Methods
 ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for food
 # Obstacles
 This class extends from AllObject
 ### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
+### Methods
+ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Obstacles
 # Shark
 This class extends from AllObject
 ### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
+### Methods
+ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Shark
 # Mine
 This class extends from AllObject
+### Methods
+ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for mine
+# Userfish
+This class extends from Fishes
 ### Variables
-* dir: image for food
-* imageSize: tells how large is the area covered by the image
+direction: shows direction of fish
+stateOflosingLife: record for state of fish while losing life
+stateOfLosingHealth: record for state of fish while losing health
+Up: show is user moving up
+Right: show is user moving right
+Down: show is user moving down
+Left: show is user moving left
+### Methods
+updatePosition() update position for user fish
+ChangeSpeedAndDirection() user fish do not do normal change direction and speed
+Usereat(AllObject a) user fish eat other object
+stateOfLosingLifeHandle() handle the state of losing life
+stateOfLosingHealthHandle() handle the state of losing health
+beeaten(AllObject a) handle when user fish be eaten
+sameSize() handle when user fish collision with same size fish
+facingDirection() handle facing direction of user fish
 
 
+### Methods
+ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Obstacles
