@@ -15,4 +15,8 @@
 4/22 | 2 | worked on the constructor for saving
 4/23 | 3 | worked on saving file paths
 4/24 | 2 | worked on loading logic
-| Total      |26.5 |
+4/25 | 1.3 | worked on loading implementation
+4/26 | 2 | worked on loading implementation and bug fixes
+4/27 | 2 | worked more on loading implementation
+4/28 | 5 | finished loading implementation, bug testing, commenting, high scores saving, various modifications to work with new model
+| Total      |36.9 |
