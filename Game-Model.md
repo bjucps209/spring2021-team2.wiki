@@ -19,7 +19,7 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * limitOfPosionFish: limitation of how many poison fish appear on the screen.
 * isCheatModeOn: if cheat mode is on, user fish will not die
 * isGameOver: use to handle even while user win or lose
-* user: this object is user fish
+
 ### Methods
 * Fishmeet(): handle while two fish touch each other
 * blockingArea(): block the area that do not allow user to swim cross
