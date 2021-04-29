@@ -66,7 +66,18 @@
 ### Final Release Candidate Wed April 28
 | Project Management	| Type| Developer|Status|
 |--------               |-----|----------|-------|
-|Final reversion 	|???|	All|???|
+|Final reversion 	|Required|	All|Completed|
+|Title Screen 	|B-level|	All|Completed|
+|Scoring	|B-level|	Shibin|Completed|
+|Sound Effects|B-level|	Shubin|Completed|
+|Cheat mode|B-level|	Shubin|Completed|
+|Sound Effects|B-level|	Shubin|Completed|
+|Cheat mode|B-level|	Shubin|Completed|
+|Help screen|B-level|	Alexander |Completed|
+|Game Save/load|B-level|	Menking |Completed|
+|Fish Health Value|A-level|	Shubin|Completed|
+|Easter Eggs|A-level|	PosionMine Fish |Completed|
+
 
 
 ## Developer Ownership's
