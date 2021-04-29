@@ -30,5 +30,7 @@
 |4/27|3|Worked on design of Title page, Help screen, and High Scores screen|
 |4/28|4|Finished design of Help screen, and High Scores screen, High Scores now work with the game.|
 |4/28|1|Reassured tests work, also made sure enough comments were in my code|
+|4/28|1|Finished testing|
 |Total|42|
+
 
