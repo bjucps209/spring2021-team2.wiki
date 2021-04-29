@@ -18,4 +18,7 @@
 | 4/18      |8      |record video, fxml file, model updata|
 | 4/23      |2      |Worked on model|
 | 4/24      |6      |Worked on model, video, road map, readme updata|
-| Total      |40|
+| 4/26      |3      |Model debug|
+| 4/27      |3      |Model debug|
+| 4/28      |2      |Model debug, help screen, read, row map, screenshot updata|
+| Total      |48|
