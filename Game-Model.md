@@ -69,43 +69,37 @@ Thisclass extends from AllObject class, all kind of fish class will extend this 
 * eat(AllObject a) handle eat event
 # Food
 This class extends from AllObject
-### Variables
 ### Methods
-ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for food
+* ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for food
 # Obstacles
 This class extends from AllObject
-### Variables
 ### Methods
-ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Obstacles
+* ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Obstacles
 # Shark
 This class extends from AllObject
-### Variables
 ### Methods
-ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Shark
+* ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Shark
 # Mine
 This class extends from AllObject
 ### Methods
-ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for mine
+* ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for mine
 # Userfish
 This class extends from Fishes
 ### Variables
-direction: shows direction of fish
-stateOflosingLife: record for state of fish while losing life
-stateOfLosingHealth: record for state of fish while losing health
-Up: show is user moving up
-Right: show is user moving right
-Down: show is user moving down
-Left: show is user moving left
+* direction: shows direction of fish
+* stateOflosingLife: record for state of fish while losing life
+* stateOfLosingHealth: record for state of fish while losing health
+* Up: show is user moving up
+* Right: show is user moving right
+* Down: show is user moving down
+* Left: show is user moving left
 ### Methods
-updatePosition() update position for user fish
-ChangeSpeedAndDirection() user fish do not do normal change direction and speed
-Usereat(AllObject a) user fish eat other object
-stateOfLosingLifeHandle() handle the state of losing life
-stateOfLosingHealthHandle() handle the state of losing health
-beeaten(AllObject a) handle when user fish be eaten
-sameSize() handle when user fish collision with same size fish
-facingDirection() handle facing direction of user fish
+* updatePosition() update position for user fish
+* ChangeSpeedAndDirection() user fish do not do normal change direction and speed
+* Usereat(AllObject a) user fish eat other object
+* stateOfLosingLifeHandle() handle the state of losing life
+* stateOfLosingHealthHandle() handle the state of losing health
+* beeaten(AllObject a) handle when user fish be eaten
+* sameSize() handle when user fish collision with same size fish
+* facingDirection() handle facing direction of user fish
 
-
-### Methods
-ChangeSpeedAndDirection()  override the method in parents class, changes speed and direction for Obstacles
