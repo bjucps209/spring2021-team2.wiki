@@ -32,7 +32,7 @@ You are a fish trying to survive. This is the toughest part of the ocean as ever
 
 ## Gameplay
 
-In the game, you control one fish, which you will use to navigate throughout the ocean. You will have other fish in your way which you need to eat before you may advance to the next level. To advance, you must be bigger than all the other fish in the ocean. The player fish will be able to eat food which is scattered across the ocean, but watch out for mines which look similiar to the food. Eating a mine will kill you. The other danger you must be aware of is poison fish. Poison fish will kill you too if you are eaten by them.
+In the game, you control one fish, which you will use to navigate throughout the ocean. You will have other fish in your way which you need to eat before you may advance to the next level. To advance, you must be bigger than all the other fish in the ocean. The player fish will be able to eat food which is scattered across the ocean, but watch out for mines which look similiar to the food. Eating a mine will kill you. The other danger you must be aware of is poison fish. Poison fish will affect you too if you are eaten by them.
 
 ## Player Lives
 
