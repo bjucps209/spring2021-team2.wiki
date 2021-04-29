@@ -1,1 +1,1 @@
-Screenshots
+![Title Screen](https://github.com/bjucps209/spring2021-team2/blob/main/TitleScreen.JPG)Screenshots
