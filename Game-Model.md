@@ -3,10 +3,12 @@
 The central class of the Game Model. It holds and updates all the GameObjects.
 ### Variables
 * objectStorage: An ArrayList use to handle all all GameObjects
+* user: this object is user fish
 * life: the number of life of the user remains
 * points: the number of points user receive from eating food and other fishes
 * health: the number of health that user remains
 * level: the current level that the player is in
+* int: id;
 * numberOfFood: the number of food that currently exists
 * numberOfType1Fish: the number of the first type of fish that currently exists
 * numberOfType2Fish: the number of the second type of fish food that currently exists
@@ -21,6 +23,11 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * isGameOver: use to handle even while user win or lose
 
 ### Methods
+* userfishcollision() use to handle user fish collision with other fish
+* circleChecking(int[] circle1, int[] circle2) because all object is circle like shape, check is two objects overlap
+* increaseSizeChecker() while user fish reach certain point increase size
+* healthAndLifeChecker() use to check life and health
+* mineImport() import a mine into game
 * Fishmeet(): handle while two fish touch each other
 * blockingArea(): block the area that do not allow user to swim cross
 * add(AllObject a): adds a new GameObject to the FishGame list
@@ -29,12 +36,11 @@ The central class of the Game Model. It holds and updates all the GameObjects.
 * disableCheatMode(): turns cheat mode off
 * addshark(): Add a shark to the FishGame list
 * sharkpass(): delete everything on the way the shark passed
+* updatanum()check number of fish in the screen and update
+* update() updata position for every object
 * load(): read the file give the user chance to play the game he saved
 * save(): save the current state of game
-* userfishcollision() use to handle user fish collision with other fish
-* circleChecking(int[] circle1, int[] circle2) because all object is circle like shape, check is two objects overlap
 * situationHandle(AllObject firstobject, AllObject secondObject) handle all the things that may touch together
-* increaseSize() fish grow size
 # AllObject
 The class have variable and method that will be used by most object
 ### Variables
