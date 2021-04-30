@@ -12,5 +12,6 @@
 |4/21| 1| Worked on bugs caused on 4/20| 
 |4/22| .5| Worked on Option Buttons| 
 |4/23 |1| Had meeting with team and made sure we were all on the same page| 
-|4/24| 10| Finished Up Level Designer| 
-| Current Total:      |**49.5**|
+|4/24| 10| Finished Up Level Designer| '
+|4/28|.2| Commenting| 
+| Current Total:      |**49.7**|
